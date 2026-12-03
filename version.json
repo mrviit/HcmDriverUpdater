@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.4_c5_debug.apk",
-  "changelog": "Cập nhật v1.4 (c5): Thêm hiển thị badge số phiên bản trực quan sắc nét, tối ưu OOM và tích hợp Firebase Crashlytics."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.5_c6_debug.apk",
+  "changelog": "Cập nhật v1.5 (c6): Nâng cấp phiên bản và tối ưu hiển thị bản đồ."
 }
