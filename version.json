@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.6_c7_debug.apk",
-  "changelog": "Cập nhật v1.6 (c7): Sửa lỗi tự động cài đặt bản cập nhật (thêm quyền REQUEST_INSTALL_PACKAGES, hướng dẫn cấp quyền và lưu file vào cache riêng)."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.7_c8_debug.apk",
+  "changelog": "Cập nhật v1.7 (c8): Kiểm tra tính năng tự động tải và cài đặt bản cập nhật mới."
 }
