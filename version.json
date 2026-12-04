@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.7_c8_debug.apk",
-  "changelog": "Cập nhật v1.7 (c8): Kiểm tra tính năng tự động tải và cài đặt bản cập nhật mới."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.9_c10_debug.apk",
+  "changelog": "Cập nhật v1.9 (c10): Cải thiện hiển thị bản đồ và dữ liệu khu vực."
 }
