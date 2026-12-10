@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.11_c12_debug.apk",
-  "changelog": "Cập nhật v1.11 (c12): Hiển thị mức zoom hiện tại trên bản đồ."
+  "versionCode": 13,
+  "versionName": "1.12",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.12_c13_debug.apk",
+  "changelog": "Cập nhật v1.12 (c13): Hỗ trợ kích hoạt crash thử nghiệm khi chạm 5 lần vào version."
 }
