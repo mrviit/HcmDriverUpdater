@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.12_c13_debug.apk",
-  "changelog": "Cập nhật v1.12 (c13): Hỗ trợ kích hoạt crash thử nghiệm khi chạm 5 lần vào version."
+  "versionCode": 14,
+  "versionName": "1.13",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.13_c14_debug.apk",
+  "changelog": "Cập nhật v1.13 (c14): Giữ màn hình luôn sáng khi mở app và cấu hình Google Analytics."
 }
