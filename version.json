@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.13_c14_debug.apk",
-  "changelog": "Cập nhật v1.13 (c14): Giữ màn hình luôn sáng khi mở app và cấu hình Google Analytics."
+  "versionCode": 15,
+  "versionName": "1.14",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.14_c15_debug.apk",
+  "changelog": "Tự động đổi zoom luân phiên 13.4/11.1 sau mỗi 3 phút và tái định vị sau 5 phút không thao tác."
 }
