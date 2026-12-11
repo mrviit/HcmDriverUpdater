@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.14_c15_debug.apk",
-  "changelog": "Tự động đổi zoom luân phiên 13.4/11.1 sau mỗi 3 phút và tái định vị sau 5 phút không thao tác."
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.15_c16_debug.apk",
+  "changelog": "Tự động thu nhỏ nhãn xã phường khi có nguy cơ chen chúc, ưu tiên nhãn vị trí hiện tại và nhãn được chọn."
 }
