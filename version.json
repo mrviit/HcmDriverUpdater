@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.15_c16_debug.apk",
-  "changelog": "Tự động thu nhỏ nhãn xã phường khi có nguy cơ chen chúc, ưu tiên nhãn vị trí hiện tại và nhãn được chọn."
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.16_c17_debug.apk",
+  "changelog": "Căn chỉnh nhãn xã phường theo biên polygon và cân bằng khoảng trống bắc/nam; điều chỉnh font theo độ rộng polygon."
 }
