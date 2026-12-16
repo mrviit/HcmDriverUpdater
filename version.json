@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.16_c17_debug.apk",
-  "changelog": "Căn chỉnh nhãn xã phường theo biên polygon và cân bằng khoảng trống bắc/nam; điều chỉnh font theo độ rộng polygon."
+  "versionCode": 18,
+  "versionName": "1.17",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.17_c18_debug.apk",
+  "changelog": "Đổi mức auto zoom mỗi 2 phút theo dãy 13.4, 13.1, 12.7, 12.1, 11.7, 11.3; bổ sung cỡ chữ nhãn nhỏ cho zoom thấp."
 }
