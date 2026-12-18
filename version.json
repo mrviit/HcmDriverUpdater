@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
-  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.17_c18_debug.apk",
-  "changelog": "Đổi mức auto zoom mỗi 2 phút theo dãy 13.4, 13.1, 12.7, 12.1, 11.7, 11.3; bổ sung cỡ chữ nhãn nhỏ cho zoom thấp."
+  "versionCode": 19,
+  "versionName": "1.18",
+  "apkUrl": "https://raw.githubusercontent.com/mrviit/HcmDriverUpdater/main/HcmDriverLocation_v1.18_c19_debug.apk",
+  "changelog": "Auto zoom mỗi 2 phút theo dãy 13.1, 12.7, 12.1, 11.7 rồi lặp ngược lại."
 }
